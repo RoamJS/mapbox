@@ -17,7 +17,7 @@
   "dependencies": {
     "leaflet": "^1.7.1",
     "react-leaflet": "^3.0.2",
-    "roamjs-components": "^0.80.3"
+    "roamjs-components": "^0.91.0"
   },
   "samepage": {
     "extends": "node_modules/roamjs-components/package.json"
